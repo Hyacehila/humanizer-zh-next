@@ -122,7 +122,7 @@ git clone https://github.com/Hyacehila/humanizer-zh-next <SKILLS_DIR>/humanizer-
 
 原有四项来源继续保留，采用版本详见 [上游整合记录](docs/upstream-sources.md)：
 
-- [blader/humanizer](https://github.com/blader/humanizer)：通用基线更新至 3.1.0。
+- [blader/humanizer 5.0.2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) 提供短评语气、作者感受和文件核对规则。另将其[行为测试](https://github.com/blader/humanizer/blob/897c4c2d4ba6af94e842382c0a1df9fea419e121/tests/edits.md)改编为 6 条中文案例。
 - [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)：采用 2026-09-23 的语义保真与中文修订。
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop)：保留适合中文的编辑思路，采用提交未变。
 - [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer)：承接 1.3.0 的 0.3.3 学术基线，采用提交未变。
@@ -130,13 +130,15 @@ git clone https://github.com/Hyacehila/humanizer-zh-next <SKILLS_DIR>/humanizer-
 2.0.0 新增的两项来源继续保留：
 
 - [jiji262/humanizer-chinese](https://github.com/jiji262/humanizer-chinese)：选择性引用中文句式、弱动词、无主句、语域和防假口语，全部融入主文件，不创建独立 reference。
-- [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)：选择性适配 copy-editing 的分维度审阅。
+- [coreyhaines31/marketingskills 的 copy-editing 2.2.5](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/copy-editing) 提供分维度审阅、局部修改和商务卖点补证的方法。
 
 2.1.0 新增参考 [deathcats4/scientific-manuscript-editor](https://github.com/deathcats4/scientific-manuscript-editor)，主要吸收以下内容：
 
 - [科学主张与必要限定](https://github.com/deathcats4/scientific-manuscript-editor/blob/9371352cf7153076065421e8686bf1139f61ddc6/references/scientific-integrity.md)：让主张直接表达边界，减少叠加限定与对未提出主张的防御。
 - [学术自然度](https://github.com/deathcats4/scientific-manuscript-editor/blob/9371352cf7153076065421e8686bf1139f61ddc6/references/academic-naturalness.md)与[学术表达保护](https://github.com/deathcats4/scientific-manuscript-editor/blob/9371352cf7153076065421e8686bf1139f61ddc6/references/academic-protection.md)：按实际作用识别重复，删除或合并后保留论证和引用关系。
 - [全文一致性](https://github.com/deathcats4/scientific-manuscript-editor/blob/9371352cf7153076065421e8686bf1139f61ddc6/references/continuity-and-consistency.md)与[讨论组织](https://github.com/deathcats4/scientific-manuscript-editor/blob/9371352cf7153076065421e8686bf1139f61ddc6/references/discussion.md)：按章节功能保留限定，综合已有判断时避免重复整套辩护。
+
+本次复核还参考了 [scientific-manuscript-editor 1.15.0 及截至 2026-12-27 的主干更新](https://github.com/deathcats4/scientific-manuscript-editor/tree/0ac5f08e99c8ccdf16fd55af07599fec1ba88104)，补充引文与判断、图表与数值、术语与定义的核对方法，以及论证审阅和草稿用途的判断。
 
 这些方法已按本项目的中文编辑范围改写；未引入该项目的完整论文起草、作者访谈、跨会话状态文件或多阶段交接流程。采用版本、许可与具体取舍见 [上游整合记录](docs/upstream-sources.md) 和 [第三方声明](THIRD_PARTY_NOTICES.md)。
 

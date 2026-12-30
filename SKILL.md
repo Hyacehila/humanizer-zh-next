@@ -7,7 +7,7 @@ description: |
 license: MIT
 metadata:
   version: "2.1.0"
-  upstream-reviewed: "2026-10-15"
+  upstream-reviewed: "2026-12-30"
 ---
 
 # Humanizer-zh-next：中文表达编辑
@@ -32,7 +32,7 @@ metadata:
 
 ### 编辑深度
 
-先判断读者、用途、保留结构和期望深度。缺少作者样本不妨碍常规编辑；只有歧义会实质改变内容、立场或操作范围时才询问。
+先判断读者、用途、保留结构和期望深度。缺少作者样本不妨碍常规编辑；只有歧义会实质改变内容、立场或操作范围时才询问。用户只指定某个词、句子、标题或段落时，读上下文核对含义和语气，只改指定部分。若需连带修改相邻文字，先指出原因。用户只问是否合适时，先给判断。
 
 | 用户请求 | 默认处理 |
 | --- | --- |
@@ -99,9 +99,9 @@ metadata:
 
 ### 保留原稿已有的个性
 
-随笔和评论可以有判断、幽默、矛盾、短句与旁白。技术说明、公文和百科中的中性表达同样可以自然，不需要强加第一人称和情绪。
+随笔和评论可以有判断、幽默、矛盾、短句与旁白。技术说明、公文和百科中的中性表达同样可以自然，不需要强加第一人称和情绪。聊天、吐槽和差评里的缩写、断句和重话可以保留。除非用户要求缓和语气，不把明确的不满改成委婉建议。
 
-- 原稿有真实细节，就保留它们，不用抽象赞美替换。
+- 原稿有真实细节，就保留它们，不用抽象赞美替换。分清作者亲述的感受和替读者设想的反应。后者只为渲染效果、没有独立信息时可以删。
 - 原稿有混合情绪，不替作者整理成积极结论。
 - 原稿有明确取舍，就写清取舍及已有理由，不替作者补理由。
 - 节奏由内容决定。不要为了变化故意插入碎片句、跑题或错误。
@@ -674,7 +674,7 @@ metadata:
 
 ### 执行与核对
 
-1. 读取指定文件和适用项目规则，确认正文、结构及格式的编辑范围。
+1. 读取指定文件和适用项目规则，确认正文、结构及格式的编辑范围。整篇编辑时逐份重读当前文件，即使刚写过也要核对最新内容。长文分块读到末尾。局部编辑读指定部分及必要的上下文。
 2. 保留原稿用于前后对照，按实际语法识别受保护内容，不把整个文件当作普通段落。
 3. 只写回范围内的终稿。核对列表拆合、标题、标签、引语、链接和正文是否仍对应正确对象。
 4. 对照受保护部分，检查结构与语义。原始副本使用任务允许的临时位置，不把个人稿件加入公开仓库。
@@ -723,7 +723,7 @@ python scripts/check_structure.py original.md edited.md --allow headings --allow
 
 - **粘贴文本或嵌入其他任务：** 默认只给终稿。用户要求时，再给简短修改说明、前后对照或草稿过程。
 - **只审阅：** 按位置说明问题、影响和可执行建议，不默认写终稿或写回文件。
-- **文件写回：** 写入最终稿，回复简述实际修改、实际完成的检查与剩余问题；遵守本次会话对提交、推送和发布的要求。
+- **文件写回：** 无需改动时不写回。写入最终稿，回复简述实际修改、实际完成的检查与剩余问题；遵守本次会话对提交、推送和发布的要求。处理长文或多份文件时，逐份说明核对范围，点明未读或未核对的部分。
 - **学术与提案：** 实质论断调整按对应 reference 报告；材料缺口放在正文之外，不编好再笼统提醒核实。
 - **无问题：** 可以保持原样，不为了显示工作量制造修改。
 
@@ -771,9 +771,9 @@ python scripts/check_structure.py original.md edited.md --allow headings --allow
 
 本文件承接原项目的通用模式、体裁矩阵、作者样本方法和中文示例，并选择性适配下列固定版本。来源提供编辑规则，不是需要在线调用的服务。
 
-- [blader/humanizer 3.1.0](https://github.com/blader/humanizer/tree/225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8)：通用模式、信息优先、对话上下文和文件保护。
+- [blader/humanizer 5.0.2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121)：通用模式、信息优先、对话上下文、短评语气和文件保护。
 - [op7418/Humanizer-zh 2026-09-23](https://github.com/op7418/Humanizer-zh/tree/f4518a8eab97b8bfebc66a89d34320a89bef6930)：中文语义、限定、归因、反例与结构核对。
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop/tree/8da1f030185bdfe8471220585162991eaeb970e9)：抽象行动者、无信息铺垫和重复收尾。
 - [jiji262/humanizer-chinese 1.0.0](https://github.com/jiji262/humanizer-chinese/tree/1d6c08e10fbfe0e1b36ac784834451c6aae0a92c)：选择性参考中文句法、弱动词、无主句、语域和防假口语，内容融入主文件。
 
-商务分支参考 coreyhaines31/marketingskills 的 copy-editing；学术与基金分支承接原项目 1.3.0，并参考 AIScientists-Dev/academic-humanizer。版权与原始许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。维护记录在 README 指向的 `docs/`，普通编辑无需加载。
+局部修改和商务审阅参考 [coreyhaines31/marketingskills 的 copy-editing 2.2.5](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/copy-editing)。学术与基金分支承接原项目 1.3.0，并参考 AIScientists-Dev/academic-humanizer。学术分支另参考 deathcats4/scientific-manuscript-editor。版权与原始许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。维护记录在 README 指向的 `docs/`，普通编辑无需加载。

@@ -1,24 +1,26 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-10-15",
+  "reviewed_on": "2026-12-30",
   "project_version": "2.1.0",
   "local_base": "cf08ea33910a094f6738cec01ed9c6fc19acc2f9",
   "remote_base": "10795c2964cec5d1f4bc4c7830b51adaa5eca33c",
   "sources": [
     {
       "repository": "blader/humanizer",
-      "commit": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8",
-      "version": "3.1.0",
+      "commit": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+      "version": "5.0.2",
       "license": "MIT",
       "source_paths": [
         "SKILL.md",
-        "CHANGELOG.md"
+        "CHANGELOG.md",
+        "tests/edits.md"
       ],
       "adapted_into": [
-        "SKILL.md"
+        "SKILL.md",
+        "tests/behavior-cases.json"
       ],
-      "contribution": "信息优先、禁止编造、对话上下文、假想反对意见及文件模式",
-      "not_adopted": "单次命中即强制修改、默认展示草稿、英文排版规则和完整插件包装"
+      "contribution": "沿用信息优先、禁止编造、对话上下文与假想反对意见的判断。保留短评语气，区分亲述和假想反应，逐份核对文件。将数字、引语和交付要求的测试改编为 6 条中文案例",
+      "not_adopted": "不凭常识补充原稿外的事实，不按命中次数决定改写，不引入英文排版规则和完整插件包装"
     },
     {
       "repository": "op7418/Humanizer-zh",
@@ -85,37 +87,42 @@
     },
     {
       "repository": "coreyhaines31/marketingskills",
-      "commit": "26f7342b26670e5581b48cd64e9dba3eb8a0c3aa",
-      "version": "copy-editing 2.1.0",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "version": "copy-editing 2.2.5",
       "license": "MIT",
       "source_paths": [
         "skills/copy-editing/SKILL.md",
         "skills/copy-editing/references/checklist.md"
       ],
       "adapted_into": [
+        "SKILL.md",
         "references/commercial-editing.md"
       ],
-      "contribution": "按清晰度、声音、读者利益、证据、具体性和行动条件分维度审阅",
-      "not_adopted": "评分面板、固定七轮、强制增强情绪、无依据的数据量化、承诺和转化策略"
+      "contribution": "按维度审阅商务文案。局部编辑只改指定部分，补证时说明指标、统计口径和数据来源，区分服务承诺与历史表现",
+      "not_adopted": "不引入评分面板、固定七轮、强制增强情绪或转化策略。不强制附带修改理由，不擅改相邻文字，不把待填标记、无依据的数字或承诺写入正文"
     },
     {
       "repository": "deathcats4/scientific-manuscript-editor",
-      "commit": "9371352cf7153076065421e8686bf1139f61ddc6",
-      "version": "1.9.0 + 2026-10-08 main updates",
-      "reviewed_on": "2026-10-15",
+      "commit": "0ac5f08e99c8ccdf16fd55af07599fec1ba88104",
+      "version": "1.15.0 + 2026-12-27 main updates",
+      "reviewed_on": "2026-12-30",
       "license": "MIT",
       "source_paths": [
         "references/scientific-integrity.md",
         "references/academic-naturalness.md",
         "references/academic-protection.md",
         "references/continuity-and-consistency.md",
-        "references/discussion.md"
+        "references/discussion.md",
+        "references/results.md",
+        "references/reference-learning.md",
+        "references/reasoning-trace.md",
+        "references/style-source-contract.md"
       ],
       "adapted_into": [
         "references/academic-writing.md"
       ],
-      "contribution": "主张内的边界表达、重复防御与必要限定的区分、章节限定分布、删句后的论证作用核对；中文示例重新编写",
-      "not_adopted": "完整论文起草、作者访谈、跨会话上下文文件、多阶段交接流程和独立审查体系；不把限定改为全文只说一次的硬规则"
+      "contribution": "主张边界、重复防御和必要限定沿用 1.9.0 的适配。补充引文与判断、结果数值与图表、术语与定义的对应检查。区分解释缺失和证据不足，审阅研究贡献，按作者指定的用途使用草稿",
+      "not_adopted": "未引入新版 scientific-integrity.md 和 academic-naturalness.md 的改动，重复限定、审稿回复与方法段保持原文。不默认检索文献，不引入完整论文起草、作者访谈、跨会话文件、多阶段交接或独立审查体系"
     }
   ],
   "reviewed_candidates": [

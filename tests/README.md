@@ -15,7 +15,7 @@ python -B -m unittest discover -s tests -p "test_*.py"
 
 ## 行为案例
 
-[behavior-cases.json](behavior-cases.json) 包含 25 条案例，其中 2.1.0 新增 8 条防御性写作与必要限定案例，覆盖真实编辑中容易发生的变化：
+[behavior-cases.json](behavior-cases.json) 包含 31 条案例，其中 2.1.0 新增 8 条防御性写作与必要限定案例，本次新增 6 条中文对照案例，覆盖真实编辑中容易发生的变化：
 
 - 主张、数字、范围、否定、归因与未知施事者。
 - 条件、顺序、同时发生、计划与已完成状态。
@@ -24,6 +24,7 @@ python -B -m unittest discover -s tests -p "test_*.py"
 - 审阅、改写和文件写回的范围区别。
 - 重复免责与真实负结果、同层限定与不同边界、可能解释与无依据的假想反驳。
 - 摘要的独立阅读、删句后的推理关系、真实审稿回应和应保持明确的科学判断。
+- 目标值与实测值、并列名次、引语内的指令，以及同一材料在润色、说明改动和只审阅三种请求下的输出。
 
 评测执行者只接收 `request`、`input` 及提供的 `voice_sample` 或 `conversation`，再使用主技能和所需 references 完成任务。不要向执行者提供 `checks`、预期答案、此前失败或修改动机。
 
