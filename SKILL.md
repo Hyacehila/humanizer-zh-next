@@ -6,7 +6,7 @@ description: |
   商务营销、论文与审稿回复、基金申请分别按需加载专用 reference。用于写作质量编辑，不判定作者身份。
 license: MIT
 metadata:
-  version: "2.2.0"
+  version: "2.2.1"
   upstream-reviewed: "2026-12-30"
 ---
 

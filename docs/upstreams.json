@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-12-30",
-  "project_version": "2.2.0",
+  "project_version": "2.2.1",
   "local_base": "cf08ea33910a094f6738cec01ed9c6fc19acc2f9",
   "remote_base": "10795c2964cec5d1f4bc4c7830b51adaa5eca33c",
   "sources": [
