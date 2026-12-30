@@ -6,7 +6,7 @@ description: |
   商务营销、论文与审稿回复、基金申请分别按需加载专用 reference。用于写作质量编辑，不判定作者身份。
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
   upstream-reviewed: "2026-12-30"
 ---
 
@@ -74,7 +74,7 @@ metadata:
 
 ## 作者声音与个性
 
-这是原项目已有的写作样本使用方法。用户提供或明确指定样本时，观察其表达习惯；没有样本时，保留原稿语域，采用适合用途的现代中文。
+用户提供或明确指定样本时，观察其表达习惯。没有样本时，保留原稿语域，采用适合用途的现代中文。
 
 ### 使用作者样本
 
@@ -769,11 +769,11 @@ python scripts/check_structure.py original.md edited.md --allow headings --allow
 
 ## 规则来源
 
-本文件承接原项目的通用模式、体裁矩阵、作者样本方法和中文示例，并选择性适配下列固定版本。来源提供编辑规则，不是需要在线调用的服务。
+本技能按中文编辑场景选用以下项目的规则。执行编辑任务时无需访问上游仓库。
 
-- [blader/humanizer 5.0.2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121)：通用模式、信息优先、对话上下文、短评语气和文件保护。
-- [op7418/Humanizer-zh 2026-09-23](https://github.com/op7418/Humanizer-zh/tree/f4518a8eab97b8bfebc66a89d34320a89bef6930)：中文语义、限定、归因、反例与结构核对。
-- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop/tree/8da1f030185bdfe8471220585162991eaeb970e9)：抽象行动者、无信息铺垫和重复收尾。
-- [jiji262/humanizer-chinese 1.0.0](https://github.com/jiji262/humanizer-chinese/tree/1d6c08e10fbfe0e1b36ac784834451c6aae0a92c)：选择性参考中文句法、弱动词、无主句、语域和防假口语，内容融入主文件。
+- [blader/humanizer](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) 提供通用模式、信息保留、对话上下文、短评语气和文件保护方面的规则。
+- [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh/tree/f4518a8eab97b8bfebc66a89d34320a89bef6930) 提供中文语义、限定和归因的反例与结构核对方法。
+- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop/tree/8da1f030185bdfe8471220585162991eaeb970e9) 用于识别抽象行动者、无信息铺垫和重复收尾。
+- [jiji262/humanizer-chinese](https://github.com/jiji262/humanizer-chinese/tree/1d6c08e10fbfe0e1b36ac784834451c6aae0a92c) 用于检查中文句法、弱动词、无主句和语域，避免刻意口语化。
 
-局部修改和商务审阅参考 [coreyhaines31/marketingskills 的 copy-editing 2.2.5](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/copy-editing)。学术与基金分支承接原项目 1.3.0，并参考 AIScientists-Dev/academic-humanizer。学术分支另参考 deathcats4/scientific-manuscript-editor。版权与原始许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。维护记录在 README 指向的 `docs/`，普通编辑无需加载。
+局部修改和商务审阅参考 [coreyhaines31/marketingskills 的 copy-editing](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/copy-editing)。学术与基金提案参考 AIScientists-Dev/academic-humanizer，学术分支还参考 deathcats4/scientific-manuscript-editor。来源与取舍见[上游整合记录](docs/upstream-sources.md)，版权与许可见[第三方声明](THIRD_PARTY_NOTICES.md)。

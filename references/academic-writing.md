@@ -132,4 +132,4 @@
 
 最后同时核对：科学含义和主张强度是否保持，重复防御是否减少、论证是否仍然清楚。保留必要限定可以是正确结果，不以删除数量、语气更强或字数减少作为通过标准。
 
-承接本项目 1.3.0 的中文学术 reference 与 AIScientists-Dev/academic-humanizer 0.3.3。2.1.0 选择性参考 deathcats4/scientific-manuscript-editor，补充防御性表达、限定分布和论证作用核对。本轮从该项目 1.15.0 及后续主干更新中选取引文、结果、术语、论证和草稿用途的核对方法。采用版本与取舍见维护文档 [上游整合记录](../docs/upstream-sources.md)，编辑任务不需要额外加载。
+学术语体、研究结果保护和证据审阅参考 AIScientists-Dev/academic-humanizer。必要限定、引文与论点、结果数值、术语、研究贡献和草稿用途的核对方法参考 deathcats4/scientific-manuscript-editor。具体来源与取舍见[上游整合记录](../docs/upstream-sources.md)，编辑时无需加载该记录。

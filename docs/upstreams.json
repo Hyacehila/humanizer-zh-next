@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-12-30",
-  "project_version": "2.1.0",
+  "project_version": "2.2.0",
   "local_base": "cf08ea33910a094f6738cec01ed9c6fc19acc2f9",
   "remote_base": "10795c2964cec5d1f4bc4c7830b51adaa5eca33c",
   "sources": [
@@ -19,7 +19,7 @@
         "SKILL.md",
         "tests/behavior-cases.json"
       ],
-      "contribution": "沿用信息优先、禁止编造、对话上下文与假想反对意见的判断。保留短评语气，区分亲述和假想反应，逐份核对文件。将数字、引语和交付要求的测试改编为 6 条中文案例",
+      "contribution": "保留原文信息、语气和对话上下文，区分作者亲述与假想反应，逐份核对文件。数字、引语和交付要求的测试用于 6 条中文对照案例",
       "not_adopted": "不凭常识补充原稿外的事实，不按命中次数决定改写，不引入英文排版规则和完整插件包装"
     },
     {
@@ -68,7 +68,7 @@
         "references/academic-writing.md",
         "references/grant-proposals.md"
       ],
-      "contribution": "承接本项目 1.3.0 的学术能力，分离结果保护、证据校准和提案可行性",
+      "contribution": "学术语体、研究结果保护、论断与证据核对、提案可行性审阅",
       "not_adopted": "统一禁用破折号，以及把特定机构的栏目、页数和年度规则作为通用要求"
     },
     {
@@ -104,7 +104,7 @@
     {
       "repository": "deathcats4/scientific-manuscript-editor",
       "commit": "0ac5f08e99c8ccdf16fd55af07599fec1ba88104",
-      "version": "1.15.0 + 2026-12-27 main updates",
+      "version": "1.15.0 + 2026-12-27 main updates (scientific-integrity.md and academic-naturalness.md use 1.9.0 + 2026-10-08 main updates)",
       "reviewed_on": "2026-12-30",
       "license": "MIT",
       "source_paths": [
@@ -121,8 +121,8 @@
       "adapted_into": [
         "references/academic-writing.md"
       ],
-      "contribution": "主张边界、重复防御和必要限定沿用 1.9.0 的适配。补充引文与判断、结果数值与图表、术语与定义的对应检查。区分解释缺失和证据不足，审阅研究贡献，按作者指定的用途使用草稿",
-      "not_adopted": "未引入新版 scientific-integrity.md 和 academic-naturalness.md 的改动，重复限定、审稿回复与方法段保持原文。不默认检索文献，不引入完整论文起草、作者访谈、跨会话文件、多阶段交接或独立审查体系"
+      "contribution": "区分重复防御与必要限定，核对引文与判断、结果数值与图表、术语与定义的对应关系。区分解释缺失和证据不足，审阅研究贡献，按作者指定的用途使用草稿",
+      "not_adopted": "不限制同一限定在全文中的出现次数，不套用审稿回复和方法段的额外流程。不默认检索文献，不引入完整论文起草、作者访谈、跨会话文件、多阶段交接或独立审查体系"
     }
   ],
   "reviewed_candidates": [
